@@ -1,4 +1,4 @@
-# 📸 Photo Management App (React + Cloudinary)
+# 📸 Photo Management Web App
 
 A simple and clean Photo Management Web App built with **React**, where users can:
 
